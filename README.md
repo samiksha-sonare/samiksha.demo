@@ -1,2 +1,2 @@
 # samiksha.demo
-this is my frist repo
+This Is My First Git Repo.
